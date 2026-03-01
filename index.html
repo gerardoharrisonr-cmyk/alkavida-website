@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALKAVIDA | Agua Purificada en Mexicali</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="water-background">
+        <div class="blob blob1"></div>
+        <div class="blob blob2"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">
+                <img src="logo.jpg" alt="ALKAVIDA Logo"
+                    onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgODAiPjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iODAiIGZpbGw9IiNmZmYiIHJ4PSI4Ii8+PHRleHQgeT0iNDUiIHg9IjI1IiBmb250LXNpemU9IjIyIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiM0MjI5ODciPkFMS0FWSURBPC90ZXh0Pjwvc3ZnPg=='" />
+            </div>
+            <div class="nav-links">
+                <a href="#servicios" class="nav-link">Servicios</a>
+                <a href="#ciencia" class="nav-link">La Ciencia</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+                <button id="editToggleBtn" class="nav-btn">Activar Edición</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container" id="editableContent">
+        <header class="hero">
+            <div class="badge" data-editable>Servicio de Agua Premium</div>
+            <h1 data-editable>Equilibrio <span>Natural</span></h1>
+            <p class="description" data-editable>La mejor planta purificadora de agua en todo Mexicali. Ofrecemos agua
+                de la más alta calidad para tu hogar y negocio.</p>
+
+            <div class="features-bar">
+                <div class="feature">
+                    <div class="feature-val" data-editable>pH 9.5+</div>
+                    <div class="feature-label" data-editable>Alcalinidad Óptima</div>
+                </div>
+                <div class="feature-divider"></div>
+                <div class="feature">
+                    <div class="feature-val" data-editable>100%</div>
+                    <div class="feature-label" data-editable>Purificada</div>
+                </div>
+                <div class="feature-divider"></div>
+                <div class="feature">
+                    <div class="feature-val" data-editable>MXL</div>
+                    <div class="feature-label" data-editable>Servicio Local</div>
+                </div>
+            </div>
+        </header>
+
+        <main id="servicios">
+            <div class="section-header">
+                <h2 data-editable>Nuestros Productos</h2>
+                <p class="subtitle-desc" data-editable>Reserva en línea nuestros productos premium y pasa por ellos. No requiere pago, solo tu correo para mantenerte informado.</p>
+            </div>
+
+            <div class="grid" id="servicesGrid">
+                <!-- Service cards will be injected here via JavaScript -->
+            </div>
+        </main>
+
+        <section id="ciencia" class="science-section">
+            <div class="science-layout">
+                <div class="science-content-box">
+                    <h2 class="special-title" data-editable>Equilibrio Natural</h2>
+                    <h3 class="subtitle-gradient" data-editable>La Mejor de Todo Mexicali</h3>
+                    <p class="science-desc" data-editable>
+                        Nuestra planta cuenta con tecnología de punta en purificación y un proceso avanzado de
+                        ionización.
+                        El agua alcalina ALKAVIDA hidrata a nivel celular, equilibra tu pH y desintoxica tu cuerpo de
+                        forma natural.
+                        <br><br>
+                        <strong>Siéntete con más energía y protege a tu familia con la calidad #1 de la ciudad.</strong>
+                    </p>
+                    <ul class="science-benefits">
+                        <li>
+                            <svg viewBox="0 0 24 24" width="20" height="20" stroke="var(--accent-cyan)" stroke-width="2"
+                                fill="none">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span data-editable>Hidratación Superior Genuina</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" width="20" height="20" stroke="var(--accent-cyan)" stroke-width="2"
+                                fill="none">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span data-editable>Filtros de Ósmosis de Alta Precisión</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" width="20" height="20" stroke="var(--accent-cyan)" stroke-width="2"
+                                fill="none">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span data-editable>Proceso 100% Libre de Bacterias</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="science-media" id="scienceMediaContainer">
+                    <img id="scienceImage"
+                        src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNjAwIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCIgZmlsbD0iI2YxZjVmOSIvPjx0ZXh0IHg9IjMwMCIgeT0iMzAwIiBmb250LWZhbWlseT0iYXJpYWwiIGZvbnQtc2l6ZT0iMjQiIGZpbGw9IiM5NDBhYWQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkhheiBjbGljIGFxdcOtIHBhcmEgc3ViaXIgdHkgaW1hZ2VuIG8gZG9jdW1lbnRvPC90ZXh0Pjwvc3ZnPg=="
+                        alt=" Placeholder Imagen " class="editable-image" />
+                    <input type="file" id="scienceUpload" accept="image/*,video/*" style="display: none;">
+                    <div class="media-overlay">
+                        <span>Click para Cambiar Multimedia</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact-section">
+            <h2 data-editable>Información de Contacto</h2>
+            <div class="contact-card glass-card">
+                <div class="contact-info">
+                    <h3 data-editable>Visítanos en Mexicali</h3>
+                    <p data-editable><strong>Dirección:</strong> Plaza Rasa, Novena, Nuevo Mexicali, 21399</p>
+                    <p data-editable><strong>Teléfono:</strong> 702-773-3920</p>
+                    <p data-editable><strong>Email:</strong> gerardoharrisonr@gmail.com</p>
+                    <div style="margin-top: 2rem;">
+                        <button class="nav-btn" style="width: 100%; border: none;">Contactar Ahora</button>
+                    </div>
+                </div>
+                <div class="contact-map"
+                    style="background: rgba(121, 78, 209, 0.05); border-radius: 12px; display: flex; align-items: center; justify-content: center; min-height: 200px;">
+                    <p style="color: var(--accent-purple); font-weight: 500;" data-editable>[Mapa de Ubicación
+                        Próximamente]</p>
+                </div>
+            </div>
+        </section>
+        <!-- Reservation Modal -->
+        <div id="reservationModal" class="modal-overlay hidden">
+            <div class="modal-content glass-card">
+                <div class="modal-header">
+                    <h2 data-editable>Reservar <span id="modalProductName" style="color: var(--accent-cyan);">Producto</span></h2>
+                    <button id="closeModalBtn" class="close-btn">&times;</button>
+                </div>
+                <p data-editable class="modal-desc">Déjanos tu correo para confirmar tu reserva y mantenerte informado sobre actualizaciones y nuevas promociones.</p>
+                <form id="reservationForm">
+                    <div class="input-group">
+                        <label for="userEmail" data-editable>Correo Electrónico (Gmail)</label>
+                        <input type="email" id="userEmail" required placeholder="tu-correo@gmail.com">
+                    </div>
+                    <button type="submit" class="nav-btn submit-btn" data-editable style="width: 100%; margin-top: 1rem;">Confirmar Reserva</button>
+                </form>
+                <div id="successMessage" class="hidden" style="text-align: center; margin-top: 1rem;">
+                    <div class="success-icon" style="color: var(--accent-cyan); margin-bottom: 0.5rem; display: flex; justify-content: center;">
+                        <svg viewBox="0 0 24 24" width="48" height="48" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                        </svg>
+                    </div>
+                    <h3 data-editable style="color: var(--text-primary);">¡Reserva Solicitada!</h3>
+                    <p data-editable style="color: var(--text-secondary);">Pronto nos pondremos en contacto contigo.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Edit Status Toast -->
+    <div id="editNotification" class="toast">Modo Edición Activado</div>
+
+    <!-- File inputs invisibles globales -->
+    <input type="file" id="logoUpload" accept="image/*" style="display: none;">
+    <script src="script.js"></script>
+</body>
+
+</html>
